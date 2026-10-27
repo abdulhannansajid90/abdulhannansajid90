@@ -1,175 +1,162 @@
 <div align="center">
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=C77DFF&center=true&vCenter=true&width=600&lines=Computer+Science+Student+%40+IST;AI%2FGen+AI+Enthusiast;Python+%7C+Full+Stack+Developer;Building+Agentic+AI+Applications" alt="Typing SVG" />
-</a>
+# Abdul Hannan Sajid
 
-<br/>
+**Computer Science Undergraduate · AI Automation & Full-Stack Developer**
 
-![Institute](https://img.shields.io/badge/Institute-Space%20Technology-6a4c93?style=flat-square&labelColor=1a1a2e)
-![Location](https://img.shields.io/badge/📍-Islamabad,%20Pakistan-6a4c93?style=flat-square&labelColor=1a1a2e)
+Islamabad, Pakistan
 
-<br/>
-
-<a href="https://linkedin.com/in/abdul-hannan-110251386"><img src="https://img.shields.io/badge/LinkedIn-Connect-9d4edd?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a2e"/></a>
-<a href="mailto:abdulhannansajid90@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-9d4edd?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a2e"/></a>
-<a href="https://github.com/abdulhannansajid90"><img src="https://img.shields.io/badge/GitHub-Follow-9d4edd?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e"/></a>
-
-<br/><br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=abdulhannansajid90&style=flat-square&color=6a4c93)
-![Followers](https://img.shields.io/github/followers/abdulhannansajid90?style=flat-square&color=6a4c93&labelColor=1a1a2e)
-![Stars](https://img.shields.io/github/stars/abdulhannansajid90?style=flat-square&color=6a4c93&labelColor=1a1a2e)
+<a href="https://www.linkedin.com/in/abdul-hannan-110251386"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:abdulhannansajid90@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/abdulhannansajid90"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+<img src="https://img.shields.io/badge/Open%20to-Internships-2ea44f?style=flat-square" alt="Open to internships" />
 
 </div>
 
 ---
 
-### 🧠 About Me
+## About Me
 
-I'm a Computer Science student at the **Institute of Space Technology**, Islamabad, building a strong foundation in **AI, Python-based data science, and full-stack development**. I'm IBM-certified in Python for Data Science, AI & Development, with hands-on experience turning data and models into working products.
+I'm a Computer Science undergraduate at the **Institute of Space Technology (IST), Islamabad**, focused on **AI automation and full-stack web development**. I build intelligent, data-driven applications — from agentic AI workflows to production-style Next.js platforms.
 
-As an active member of **Google Developer Groups on Campus (AI/Gen AI track)**, I like combining product thinking with solid engineering — most recently building an agentic AI system during a hackathon that automated real-world booking workflows.
+- **IBM-certified** in Python for Data Science, AI & Development, with hands-on experience in Pandas and Python-based data workflows
+- **Developer Advocate** at Google Developer Groups on Campus, IST (AI / Gen AI track) and **Associate** at the AWS Student Builder Group, IST
+- Builder of **SmartDoc Connect**, an agentic AI appointment-booking platform created at the GDGoC MTM Hackathon
+- Currently deepening my expertise in **agentic AI systems, n8n automation workflows, and cloud computing**
 
-```yaml
-Currently:
-  Learning:    Advanced AI/ML systems, Agentic AI workflows
-  Building:    Full-stack apps powered by intelligent agents
-  Exploring:   Generative AI, LLM tooling, data-driven products
-  Open To:     Internships, AI/ML projects, Full-Stack collaborations
-```
+**Open to:** internships and collaborations in AI/ML, automation, and full-stack development.
 
 ---
 
-### 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**
-![Python](https://img.shields.io/badge/Python-1a1a2e?style=flat-square&logo=python&logoColor=9d4edd)
-![C++](https://img.shields.io/badge/C++-1a1a2e?style=flat-square&logo=cplusplus&logoColor=9d4edd)
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
 
 **Frontend**
-![HTML5](https://img.shields.io/badge/HTML5-1a1a2e?style=flat-square&logo=html5&logoColor=9d4edd)
-![CSS3](https://img.shields.io/badge/CSS3-1a1a2e?style=flat-square&logo=css3&logoColor=9d4edd)
-![JavaScript](https://img.shields.io/badge/JavaScript-1a1a2e?style=flat-square&logo=javascript&logoColor=9d4edd)
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 **Backend & Data**
-![Pandas](https://img.shields.io/badge/Pandas-1a1a2e?style=flat-square&logo=pandas&logoColor=9d4edd)
-![Node.js](https://img.shields.io/badge/Node.js-1a1a2e?style=flat-square&logo=nodedotjs&logoColor=9d4edd)
 
-**Tools**
-![Git](https://img.shields.io/badge/Git-1a1a2e?style=flat-square&logo=git&logoColor=9d4edd)
-![GitHub](https://img.shields.io/badge/GitHub-1a1a2e?style=flat-square&logo=github&logoColor=9d4edd)
-![VSCode](https://img.shields.io/badge/VS%20Code-1a1a2e?style=flat-square&logo=visualstudiocode&logoColor=9d4edd)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
----
+**AI & Automation**
 
-### 🤖 AI/ML Focus
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Agentic AI](https://img.shields.io/badge/Agentic%20AI%20Workflows-555555?style=flat-square)
+![Generative AI](https://img.shields.io/badge/Generative%20AI-555555?style=flat-square)
 
-| Domain | Proficiency | Details |
-|---|---|---|
-| Python for Data Science | Certified (IBM) | Pandas, data analysis workflows |
-| Agentic AI Systems | Practical experience | Built multi-agent hackathon project |
-| Gen AI / AI Fundamentals | Active learner | GDGoC AI/Gen AI track member |
+**Cloud & Tools**
 
----
-
-### 🚀 Featured Project
-
-<details>
-<summary><b>SmartDoc Connect</b> — Agentic AI Full-Stack Webapp</summary>
-<br/>
-
-Built during the **MTM Hackathon**, organized by Google Developer Groups on Campus. An agentic AI-based full-stack web application that uses multiple AI agents to book appointments and search for doctors.
-
-| Aspect | Detail |
-|---|---|
-| Stack | Full-stack web + AI agents |
-| Timeline | 06/2026 – Present |
-| Purpose | Automate healthcare appointment booking via agentic AI |
-| Context | Built at MTM Hackathon (GDGoC) |
-
-</details>
+![AWS](https://img.shields.io/badge/AWS%20Cloud-FF9900?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 ---
 
-### 💼 Experience
+## Featured Projects
 
-**General Member – AI/Gen AI** · Google Developer Groups on Campus (IST)
-`10/2025 – Present` · Islamabad, Pakistan
-Active participant in the AI/Gen AI track, engaging in workshops, hackathons, and community projects.
-`AI` `Gen AI` `Community`
+### [DiasporaGrid](https://github.com/abdulhannansajid90/diasporagrid)
 
-**Data Analyst** · Fiverr
-`12/2025 – 06/2026` · Islamabad, Pakistan
-Freelance data analysis work, applying Python and Pandas to client data problems.
-`Python` `Pandas` `Data Analysis`
+A Next.js platform that supports diaspora communities with tools for welfare, remittances, and rights protection — including a remittance comparison and tracking tool (**Hawaala Buster**), welfare assistance tracking (**Amaanat Shield**), pre-departure checks and travel advisories (**Safar Check**), an emergency SOS and rights-protection timeline (**Passport SOS**), and a wage ledger dashboard (**Ujrat Tracker**). Built under the Zyphr Labs banner.
+
+`Next.js` `TypeScript` `Tailwind CSS` `Prisma` `SQLite` `Auth.js`
+
+### SmartDoc Connect
+
+An agentic AI healthcare platform built at the **MTM Hackathon (Google Developer Groups on Campus)**. Multiple AI agents triage patient needs, search across medical specialists, and automate appointment booking end to end.
+
+`Full-Stack` `Multi-Agent AI` `AI Automation`
+
+### [EasyRent](https://github.com/abdulhannansajid90/Easyrent)
+
+A rental platform web application with an admin dashboard, role-based access control, and a PostgreSQL-backed data layer, deployed on Vercel.
+
+`Next.js` `TypeScript` `Prisma` `PostgreSQL` `Vercel`
+
+### [LAN-IP-Identifier](https://github.com/abdulhannansajid90/LAN-IP-Identifier)
+
+A C++ utility for identifying devices and IP addresses on a local network.
+
+`C++` `Networking` `Systems`
 
 ---
 
-### 🎓 Education
+## Experience
 
-**Bachelor of Science in Computer Science** — Institute of Space Technology
-`09/2025 – Present` · Islamabad, Pakistan
+**Developer Advocate** — Google Developer Groups on Campus · IST
+*Oct 2026 – Present · Islamabad, Pakistan*
+Active in the AI / Gen AI track — building in hackathons, technical workshops, and community projects on agentic and generative AI.
 
-**Intermediate (ICS)** — Punjab Group of Colleges
-`09/2023 – 05/2025` · Gujrat, Pakistan
+**Associate, Cloud Computing** — AWS Student Builder Group · IST
+*Oct 2026 – Present · Islamabad, Pakistan*
+Working with cloud computing fundamentals, AWS services, and cloud-based application development.
+
+**Data Entry Specialist** — Fiverr
+*Mar 2026 – Aug 2026 · Remote*
+Data entry and data-handling projects delivered for international clients.
+
+---
+
+## Education
+
+**B.S. Computer Science** — Institute of Space Technology (IST), Islamabad
+*2025 – 2029*
+Relevant coursework: Data Structures & Algorithms · Software Engineering
+
+**Intermediate in Computer Science (ICS)** — Punjab Group of Colleges
+*2023 – 2025*
 
 **Matriculation** — Dar-e-Arqam
-`08/2021 – 03/2023` · Gujrat, Pakistan
+*2021 – 2023*
 
 ---
 
-### 📜 Certifications
+## Certifications
 
-![IBM](https://img.shields.io/badge/IBM-Python%20for%20Data%20Science,%20AI%20%26%20Development-052FAD?style=flat-square&logo=ibm&logoColor=white)
-![Google](https://img.shields.io/badge/Google%20Developers-Launchpad%20Python-4285F4?style=flat-square&logo=google&logoColor=white)
+- **IBM** — Python for Data Science, AI & Development
+- **Google Developers Launchpad** — Python
+- **Data Analytics Job Simulation**
+- **Claude Academy** — Claude Code 101
+- **AICP**
 
 ---
 
-### 📊 GitHub Analytics
+## GitHub Stats
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=abdulhannansajid90&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1a2e&title_color=c77dff&icon_color=9d4edd&text_color=e0aaff" width="48%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=abdulhannansajid90&theme=tokyonight&hide_border=true&background=1a1a2e&ring=9d4edd&fire=c77dff&currStreakLabel=e0aaff" width="48%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdulhannansajid90&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1a2e&title_color=c77dff&text_color=e0aaff" width="48%"/>
-
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=abdulhannansajid90&show_icons=true&hide_border=true" alt="GitHub Stats" />
+  <img height="170" src="https://streak-stats.demolab.com?user=abdulhannansajid90&hide_border=true" alt="GitHub Streak" />
 </div>
 
 <div align="center">
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=abdulhannansajid90&theme=algolia&no-frame=true&column=7&margin-w=10&margin-h=10)
-
-</div>
-
-<div align="center">
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=abdulhannansajid90&theme=react-dark&bg_color=1a1a2e&color=c77dff&line=9d4edd&point=e0aaff&hide_border=true)
-
-</div>
-
-<div align="center">
-
-![Snake animation](https://raw.githubusercontent.com/abdulhannansajid90/abdulhannansajid90/output/github-contribution-grid-snake-dark.svg)
-
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdulhannansajid90&layout=compact&hide_border=true&langs_count=6" alt="Top Languages" />
 </div>
 
 ---
 
-### 📫 Connect With Me
+## Connect
 
-<div align="center">
-
-<a href="mailto:abdulhannansajid90@gmail.com"><img src="https://img.shields.io/badge/Gmail-1a1a2e?style=for-the-badge&logo=gmail&logoColor=9d4edd"/></a>
-<a href="https://linkedin.com/in/abdul-hannan-110251386"><img src="https://img.shields.io/badge/LinkedIn-1a1a2e?style=for-the-badge&logo=linkedin&logoColor=9d4edd"/></a>
-<a href="https://github.com/abdulhannansajid90"><img src="https://img.shields.io/badge/GitHub-1a1a2e?style=for-the-badge&logo=github&logoColor=9d4edd"/></a>
-
-</div>
-
----
+- **LinkedIn:** [linkedin.com/in/abdul-hannan-110251386](https://www.linkedin.com/in/abdul-hannan-110251386)
+- **Email:** [abdulhannansajid90@gmail.com](mailto:abdulhannansajid90@gmail.com)
+- **GitHub:** [github.com/abdulhannansajid90](https://github.com/abdulhannansajid90)
 
 <div align="center">
 <i>"Building intelligent, data-driven applications — one commit at a time."</i>
 </div>
-
