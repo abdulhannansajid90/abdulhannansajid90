@@ -53,7 +53,7 @@ I am a B.S. Computer Science student at the **Institute of Space Technology (IST
 A Next.js and TypeScript platform supporting diaspora communities, with tools covering remittances, welfare assistance, pre-departure checks, emergency support, and wage tracking.
 
 ### [EasyRent](https://github.com/abdulhannansajid90/Easyrent)
-A property rental web application built with Next.js and TypeScript, featuring property listings, role-based access, and an admin dashboard.
+A property and vehicle rental web application built with Next.js and TypeScript, featuring listings, role-based access, and an admin dashboard.
 
 ### [AbdulHannan-Portfolio](https://github.com/abdulhannansajid90/AbdulHannan-Portfolio)
 My personal portfolio website, built with Next.js, TypeScript, and Tailwind CSS.
@@ -62,10 +62,10 @@ My personal portfolio website, built with Next.js, TypeScript, and Tailwind CSS.
 Computer Networks assignment: an ESP32 Wi-Fi access point hosting a styled web page, with support for multiple connected users.
 
 ### [DSA-Project](https://github.com/abdulhannansajid90/DSA-Project)
-A C++ smart parking management system applying data structures and algorithms, including hash-based vehicle lookup and a priority queue.
+A C++ smart parking management system built for a Data Structures and Algorithms project, including an AVL tree implementation.
 
 ### [LAN-IP-Identifier](https://github.com/abdulhannansajid90/LAN-IP-Identifier)
-A C++ utility for identifying devices and IP addresses on a local network.
+A C++ LAN scanner that pings a subnet to detect active devices and measure response times.
 
 ## Currently Learning
 
